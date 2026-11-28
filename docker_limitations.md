@@ -2,7 +2,7 @@
 
 1. Docker has issues accessing device (host) GPUs with some non-native Linux environments, especially for Vulkan graphics API. We recommend one of the following workarounds:
 
-    - Download and use the provided bare-metal Windows or macOS executable of the AutoDRIVE Simulator (as applicable) with the [`autodrive_neoracer_api`](https://hub.docker.com/r/autodriveecosystem/autodrive_neoracer_api) container. It should work similarly.
+    - Download and use the provided standalone Windows or macOS executable of the AutoDRIVE Simulator (as applicable) with the [`autodrive_neoracer_api`](https://hub.docker.com/r/autodriveecosystem/autodrive_neoracer_api) container. It should work similarly.
 
     - From the [`autodrive_neoracer_sim`](https://hub.docker.com/r/autodriveecosystem/autodrive_neoracer_sim) container, launch AutoDRIVE Simulator in `no-graphics` mode (all rendering including vehicle camera will be disabled) by passing the IP address of the machine running the AutoDRIVE Devkit (use loopback `127.0.0.1` if running both on the same machine) as AutoDRIVE CLI arguments:
         ```bash
